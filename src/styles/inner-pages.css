@@ -1,0 +1,67 @@
+:root {
+  --color-primary: #176B96;
+  --color-navy: #0B2235;
+  --color-secondary-blue: #2586B5;
+  --color-ice-blue: #F2F8FC;
+  --color-border-blue: #D6E5EF;
+  --color-text-main: #172B3A;
+  --color-text-muted: #607586;
+  --color-accent-silver: #BFC5CA;
+}
+
+.contact-profile {
+  background-color: #ffffff;
+  color: var(--color-text-main);
+}
+
+.page-hero--contact {
+  background-color: var(--color-ice-blue);
+  border-bottom: 1px solid var(--color-border-blue);
+}
+
+.page-hero--contact .eyebrow {
+  color: var(--color-primary);
+  font-family: monospace;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+.page-hero--contact h1 {
+  color: var(--color-navy);
+}
+
+.page-hero--contact h1 em {
+  color: var(--color-primary);
+  font-style: normal;
+}
+
+.contact-method {
+  background-color: var(--color-ice-blue);
+  border: 1px solid var(--color-border-blue);
+  transition: border-color 0.2s ease;
+}
+
+.contact-method:hover {
+  border-color: var(--color-primary);
+}
+
+.contact-method strong {
+  color: var(--color-navy);
+}
+
+.contact-method span {
+  color: var(--color-primary);
+}
+
+.locations > div {
+  border: 1px solid var(--color-border-blue);
+  background-color: #ffffff;
+}
+
+.locations .eyebrow {
+  color: var(--color-primary);
+  font-family: monospace;
+  font-weight: 700;
+  text-transform: uppercase;
+}

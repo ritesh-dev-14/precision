@@ -1,0 +1,56 @@
+/* Cleaned products.css - enforcing light theme branding */
+.min-h-screen.bg-white,
+.products-page {
+  color: #142B40 !important;
+  background-color: #FFFFFF !important;
+}
+
+.min-h-screen.bg-white > section,
+.products-page > section {
+  color: #142B40 !important;
+  background-color: #FFFFFF !important;
+  border-color: #DCE3E8 !important;
+}
+
+.min-h-screen.bg-white [class*="bg-white"],
+.products-page [class*="bg-white"] {
+  background-color: #FFFFFF !important;
+}
+
+.min-h-screen.bg-white h1,
+.min-h-screen.bg-white h2,
+.min-h-screen.bg-white h3,
+.min-h-screen.bg-white strong,
+.products-page h1,
+.products-page h2,
+.products-page h3,
+.products-page strong {
+  color: #142B40 !important;
+}
+
+.min-h-screen.bg-white [class*="text-[#607586]"],
+.products-page [class*="text-[#607586]"] {
+  color: #64748B !important;
+}
+
+.min-h-screen.bg-white [class*="text-[#176B96]"],
+.min-h-screen.bg-white [class*="text-[#2586B5]"],
+.products-page [class*="text-[#176B96]"],
+.products-page [class*="text-[#2586B5]"] {
+  color: #176B96 !important;
+}
+
+.min-h-screen.bg-white [class*="border-[#D6E5EF]"],
+.products-page [class*="border-[#D6E5EF]"] {
+  border-color: #DCE3E8 !important;
+}
+
+.min-h-screen.bg-white [class*="bg-[#176B96]"],
+.products-page [class*="bg-[#176B96]"] {
+  background-color: #176B96 !important;
+}
+
+.min-h-screen.bg-white [class*="bg-[#0B2235]"],
+.products-page [class*="bg-[#0B2235]"] {
+  background-color: #0B3554 !important;
+}
