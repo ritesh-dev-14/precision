@@ -44,7 +44,7 @@ export default function Footer() {
                 className="h-10 w-auto object-contain"
               />
             </Link>
-            <p className="text-xs text-[#64748B] leading-relaxed max-w-sm font-normal">
+            <p className="text-xs text-[#176B96] leading-relaxed max-w-sm font-normal">
               {company.intro}
             </p>
           </div>
@@ -59,7 +59,7 @@ export default function Footer() {
                 <li key={label}>
                   <Link
                     to={to}
-                    className="text-[#64748B] hover:text-[#176B96] transition-colors"
+                    className="text-[#176B96] hover:text-[#0B3554] transition-colors"
                   >
                     {label}
                   </Link>
@@ -78,7 +78,7 @@ export default function Footer() {
                 <strong className="block text-[#142B40] font-bold">
                   Corporate office
                 </strong>
-                <address className="not-italic text-[#64748B] leading-relaxed flex flex-col font-normal">
+                <address className="not-italic text-[#176B96] leading-relaxed flex flex-col font-normal">
                   {offices.corporate.map((line) => (
                     <span key={line}>{line}</span>
                   ))}
@@ -88,7 +88,7 @@ export default function Footer() {
                 <strong className="block text-[#142B40] font-bold">
                   Registered office
                 </strong>
-                <address className="not-italic text-[#64748B] leading-relaxed flex flex-col font-normal">
+                <address className="not-italic text-[#176B96] leading-relaxed flex flex-col font-normal">
                   {offices.registered.map((line) => (
                     <span key={line}>{line}</span>
                   ))}
@@ -122,7 +122,7 @@ export default function Footer() {
         </div>
 
         {/* Footer Base */}
-        <div className="pt-8 border-t border-[#DCE3E8] flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 text-xs font-mono font-medium text-[#929BA5]">
+        <div className="pt-8 border-t border-[#DCE3E8] flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 text-xs font-mono font-medium text-[#176B96]">
           <span>
             © {new Date().getFullYear()} {company.name}
           </span>

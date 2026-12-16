@@ -1,6 +1,6 @@
 .company-home {
   --company-ink: #171d21;
-  --company-muted: #687277;
+  --company-muted: #176b96;
   --company-paper: #f5f4ef;
   --company-white: #fbfaf7;
   --company-line: #d7d9d4;
@@ -55,7 +55,7 @@
   align-items: center;
   gap: 12px;
   margin-bottom: 30px;
-  color: #647278;
+  color: #176b96;
 }
 
 .company-home__label > span:first-child {
@@ -70,7 +70,7 @@
 
 .company-home__label--light,
 .company-home__label--light > span:first-child {
-  color: #a7b3b5;
+  color: #9acfe5;
 }
 
 .company-home__label--light > span:first-child {
@@ -152,7 +152,7 @@
 
 .company-home__eyebrow {
   margin-bottom: 25px;
-  color: #c0cbcc;
+  color: #b8dff0;
 }
 
 .company-home__hero h1 {
@@ -170,13 +170,13 @@
 .company-home__commitments-heading h2 span,
 .company-home__closing h2 span {
   display: block;
-  color: #aebdc0;
+  color: #9acfe5;
 }
 
 .company-home__hero-intro {
   max-width: 555px;
   margin-bottom: 31px;
-  color: #d1d8d8;
+  color: #c5e7f5;
   font-size: clamp(15px, 1.4vw, 18px);
   line-height: 1.8;
 }
@@ -233,7 +233,7 @@
 .company-home__hero-note {
   max-width: 130px;
   margin: 0 0 8px;
-  color: #c1cccd;
+  color: #b8dff0;
   text-align: right;
   writing-mode: vertical-rl;
 }
@@ -249,7 +249,7 @@
   gap: 20px;
   padding: 18px 0 24px;
   border-top: 1px solid rgb(245 244 239 / 33%);
-  color: #bdc7c7;
+  color: #b8dff0;
 }
 
 .company-home__hero-footer a {
@@ -291,7 +291,7 @@
 
 .company-home__story h2 span {
   display: block;
-  color: #74848a;
+  color: var(--company-blue);
 }
 
 .company-home__story-copy {
@@ -387,7 +387,7 @@
 .company-home__outcomes-heading > p {
   max-width: 500px;
   margin-bottom: 4px;
-  color: #bbc4c4;
+  color: #b8dff0;
   font-size: 13px;
   line-height: 1.85;
 }
@@ -423,7 +423,7 @@
 .company-home__value-path li > span {
   display: block;
   margin-bottom: 23px;
-  color: #aebdc0;
+  color: #9acfe5;
   font-size: 9px;
 }
 
@@ -438,7 +438,7 @@
   margin: 20px 0 0;
   padding-top: 20px;
   border-top: 1px solid rgb(245 244 239 / 18%);
-  color: #9eacad;
+  color: #9acfe5;
   font-size: 9px;
   line-height: 1.9;
   text-transform: none;
@@ -508,7 +508,7 @@
 .company-home__micro-label {
   display: block;
   margin-bottom: 48px;
-  color: #bdc7c7;
+  color: #b8dff0;
 }
 
 .company-home__vision p {
@@ -553,7 +553,7 @@
 
 .company-home__approach-list li > span,
 .company-home__commitment-list li > span {
-  color: #6b7b80;
+  color: #176b96;
 }
 
 .company-home__approach-list h3 {
@@ -663,7 +663,7 @@
 .company-home__closing-content > p:not(.company-home__label) {
   max-width: 610px;
   margin: 0 auto 29px;
-  color: #c7d0d0;
+  color: #b8dff0;
   font-size: 14px;
   line-height: 1.8;
 }
@@ -678,7 +678,7 @@
   bottom: 24px;
   z-index: 1;
   margin-bottom: 0;
-  color: #c1cccd;
+  color: #b8dff0;
   font-size: 8px;
 }
 

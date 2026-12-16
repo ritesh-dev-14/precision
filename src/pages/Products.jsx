@@ -64,7 +64,7 @@ export default function Products() {
             Product not found.
           </h1>
 
-          <p className="text-[#64748B] max-w-lg leading-relaxed">
+          <p className="text-[#176B96] max-w-lg leading-relaxed">
             This product is not listed in our current catalogue.
             Contact our engineering team to discuss your requirements.
           </p>
@@ -91,7 +91,7 @@ export default function Products() {
             Product information unavailable.
           </h1>
 
-          <p className="text-[#64748B] max-w-lg">
+          <p className="text-[#176B96] max-w-lg">
             Contact us to discuss your rolling mill requirements.
           </p>
 
@@ -134,7 +134,7 @@ export default function Products() {
               Rolling Mill Rolls & Components
             </span>
 
-            <span className="text-[10px] md:text-xs font-medium tracking-[0.2em] uppercase text-[#929BA5]">
+            <span className="text-[10px] md:text-xs font-medium tracking-[0.2em] uppercase text-[#176B96]">
               Product Catalogue / 01
             </span>
 
@@ -167,7 +167,7 @@ export default function Products() {
 
               </div>
 
-              <p className="text-[#64748B] text-base md:text-lg max-w-xl leading-[1.9]">
+              <p className="text-[#176B96] text-base md:text-lg max-w-xl leading-[1.9]">
                 {company.intro}
               </p>
 
@@ -200,7 +200,7 @@ export default function Products() {
                     TC
                   </span>
 
-                  <span className="text-[10px] uppercase tracking-[0.16em] text-[#82909C] mt-2 block">
+                  <span className="text-[10px] uppercase tracking-[0.16em] text-[#176B96] mt-2 block">
                     Tungsten Carbide
                   </span>
                 </div>
@@ -210,7 +210,7 @@ export default function Products() {
                     TMT
                   </span>
 
-                  <span className="text-[10px] uppercase tracking-[0.16em] text-[#82909C] mt-2 block">
+                  <span className="text-[10px] uppercase tracking-[0.16em] text-[#176B96] mt-2 block">
                     Rolling Mill Applications
                   </span>
                 </div>
@@ -227,7 +227,7 @@ export default function Products() {
 
                 {/* Background index */}
 
-                <span className="absolute top-6 left-6 text-[10px] tracking-[0.2em] uppercase text-[#929BA5]">
+                <span className="absolute top-6 left-6 text-[10px] tracking-[0.2em] uppercase text-[#176B96]">
                   Featured Product
                 </span>
 
@@ -248,7 +248,7 @@ export default function Products() {
                 <div className="absolute bottom-0 left-0 right-0 border-t border-[#E1E7EB] bg-white px-6 py-5 flex items-center justify-between gap-4" style={{ backgroundColor: BRAND.white, borderColor: BRAND.border }}>
 
                   <div>
-                    <span className="text-[10px] uppercase tracking-[0.16em] text-[#929BA5] block mb-1">
+                    <span className="text-[10px] uppercase tracking-[0.16em] text-[#176B96] block mb-1">
                       Selected Product
                     </span>
 
@@ -302,7 +302,7 @@ export default function Products() {
 
             </div>
 
-            <p className="max-w-md text-sm text-[#64748B] leading-[1.9]">
+            <p className="max-w-md text-sm text-[#176B96] leading-[1.9]">
               {company.supplier}
             </p>
 
@@ -392,11 +392,11 @@ export default function Products() {
 
                       <div className="md:flex-1 space-y-2 pl-8 md:pl-0">
 
-                        <span className="block text-[10px] uppercase tracking-[0.17em] font-semibold text-[#929BA5]">
+                        <span className="block text-[10px] uppercase tracking-[0.17em] font-semibold text-[#176B96]">
                           {product.category}
                         </span>
 
-                        <p className="text-sm text-[#64748B] leading-relaxed line-clamp-2">
+                        <p className="text-sm text-[#176B96] leading-relaxed line-clamp-2">
                           {product.shortDescription || product.description}
                         </p>
 
@@ -442,11 +442,11 @@ export default function Products() {
 
                       <div className="md:flex-1 pl-8 md:pl-0">
 
-                        <span className="text-[10px] uppercase tracking-[0.17em] font-semibold text-[#929BA5]">
+                        <span className="text-[10px] uppercase tracking-[0.17em] font-semibold text-[#176B96]">
                           Listed Product Portfolio
                         </span>
 
-                        <p className="text-sm text-[#64748B] mt-2">
+                        <p className="text-sm text-[#176B96] mt-2">
                           Contact us for technical specifications and product information.
                         </p>
 
@@ -454,7 +454,7 @@ export default function Products() {
 
                       <ArrowUpRight
                         size={20}
-                        className="text-[#929BA5] group-hover:text-[#176B96] transition-colors"
+                        className="text-[#176B96] group-hover:text-[#0B3554] transition-colors"
                       />
 
                     </Link>
@@ -518,7 +518,7 @@ export default function Products() {
 
               </h2>
 
-              <p className="text-[#64748B] text-base md:text-lg leading-[1.9] max-w-lg">
+              <p className="text-[#176B96] text-base md:text-lg leading-[1.9] max-w-lg">
                 Every rolling mill has different operating conditions.
                 Connect with our engineering team to discuss your
                 application, material requirements and product specifications.
@@ -543,7 +543,7 @@ export default function Products() {
 
                 <div className="py-8 border-b border-[#DCE3E8] flex justify-between items-center gap-6" style={{ borderColor: BRAND.border }}>
 
-                  <span className="text-xs uppercase tracking-[0.17em] text-[#929BA5]">
+                  <span className="text-xs uppercase tracking-[0.17em] text-[#176B96]">
                     Email
                   </span>
 
@@ -559,7 +559,7 @@ export default function Products() {
 
                 <div className="py-8 border-b border-[#DCE3E8] flex justify-between items-center gap-6" style={{ borderColor: BRAND.border }}>
 
-                  <span className="text-xs uppercase tracking-[0.17em] text-[#929BA5]">
+                  <span className="text-xs uppercase tracking-[0.17em] text-[#176B96]">
                     Telephone
                   </span>
 
@@ -575,7 +575,7 @@ export default function Products() {
 
                 <div className="py-8 border-b border-[#DCE3E8] flex justify-between items-center gap-6" style={{ borderColor: BRAND.border }}>
 
-                  <span className="text-xs uppercase tracking-[0.17em] text-[#929BA5]">
+                  <span className="text-xs uppercase tracking-[0.17em] text-[#176B96]">
                     Product range
                   </span>
 
@@ -600,11 +600,11 @@ export default function Products() {
 
           <div className="mt-24 pt-7 border-t border-[#DCE3E8] flex flex-col sm:flex-row justify-between gap-4" style={{ borderColor: BRAND.border }}>
 
-            <span className="text-[10px] uppercase tracking-[0.2em] text-[#929BA5]">
+            <span className="text-[10px] uppercase tracking-[0.2em] text-[#176B96]">
               Precision Metallurgy
             </span>
 
-            <span className="text-[10px] uppercase tracking-[0.2em] text-[#929BA5]">
+            <span className="text-[10px] uppercase tracking-[0.2em] text-[#176B96]">
               Precision Engineered for Modern Rolling Mills
             </span>
 

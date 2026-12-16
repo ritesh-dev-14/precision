@@ -1,7 +1,7 @@
 .site-header {
   border-bottom: 1px solid #dfe2df;
   background: rgb(247 247 244 / 96%);
-  color: #252b2d;
+  color: #176b96;
 }
 
 .site-header--home-top {
@@ -32,7 +32,7 @@
   align-items: center;
   padding-inline: 7px;
   border-radius: 3px;
-  color: #343c3e;
+  color: #176b96;
   transition:
     color 180ms ease,
     background-color 180ms ease;
@@ -99,7 +99,7 @@
 }
 
 .site-header__menu-toggle {
-  color: #343c3e;
+  color: #176b96;
 }
 
 .site-header__menu-toggle:hover {
@@ -115,7 +115,7 @@
   width: 100%;
   padding-inline: 10px;
   border-color: #e4e6e3;
-  color: #343c3e;
+  color: #176b96;
   transition:
     color 180ms ease,
     background-color 180ms ease,

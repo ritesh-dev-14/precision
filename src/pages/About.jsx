@@ -74,7 +74,7 @@ export default function About() {
                 </h1>
               </div>
 
-              <p className="text-[#64748B] text-base sm:text-lg max-w-xl font-normal leading-relaxed">
+              <p className="text-[#176B96] text-base sm:text-lg max-w-xl font-normal leading-relaxed">
                 {company.expertise}
               </p>
 
@@ -106,7 +106,7 @@ export default function About() {
             </div>
           </div>
 
-          <div className="flex justify-between items-center pt-8 border-t border-[#DCE3E8] text-xs font-mono font-bold tracking-widest text-[#929BA5] uppercase">
+          <div className="flex justify-between items-center pt-8 border-t border-[#DCE3E8] text-xs font-mono font-bold tracking-widest text-[#176B96] uppercase">
             <span>Rolling mill rolls &amp; components</span>
             <span>India &bull; International markets</span>
           </div>
@@ -129,7 +129,7 @@ export default function About() {
               <p className="text-lg font-normal text-[#142B40] leading-relaxed">
                 {company.intro}
               </p>
-              <p className="text-[#64748B] leading-relaxed font-normal">
+              <p className="text-[#176B96] leading-relaxed font-normal">
                 {company.supplier}
               </p>
             </div>
@@ -148,7 +148,7 @@ export default function About() {
                 <span className="text-[#176B96] font-normal">Focused on mill performance.</span>
               </h2>
             </div>
-            <div className="lg:col-span-7 space-y-4 text-[#64748B] font-normal">
+            <div className="lg:col-span-7 space-y-4 text-[#176B96] font-normal">
               <p className="text-lg font-medium text-[#142B40] leading-relaxed">
                 {company.understanding}
               </p>
@@ -189,7 +189,7 @@ export default function About() {
                 <span className="text-[#176B96] font-normal">is cost per tonne.</span>
               </h2>
             </div>
-            <p className="lg:col-span-7 text-[#64748B] leading-relaxed text-base font-normal">
+            <p className="lg:col-span-7 text-[#176B96] leading-relaxed text-base font-normal">
               {company.quality}
             </p>
           </div>
@@ -217,7 +217,7 @@ export default function About() {
             ))}
           </ol>
 
-          <p className="text-xs text-[#64748B] border-l-4 border-[#176B96] pl-4 py-1 italic font-medium">
+          <p className="text-xs text-[#176B96] border-l-4 border-[#176B96] pl-4 py-1 italic font-medium">
             {company.innovation}
           </p>
         </div>
@@ -236,7 +236,7 @@ export default function About() {
                 </span>
               </h2>
             </div>
-            <p className="max-w-md text-[#64748B] text-sm leading-relaxed font-normal">
+            <p className="max-w-md text-[#176B96] text-sm leading-relaxed font-normal">
               A broad product portfolio for TMT bar, wire rod, and hot rolling mills.
             </p>
           </div>
@@ -252,7 +252,7 @@ export default function About() {
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <ArrowUpRight
-                    className="text-[#929BA5] group-hover:text-[#176B96] transition-colors"
+                    className="text-[#176B96] group-hover:text-[#0B3554] transition-colors"
                     size={18}
                     aria-hidden="true"
                   />
@@ -331,7 +331,7 @@ export default function About() {
                         <ArrowRight size={16} className="text-[#176B96]" aria-hidden="true" />
                       )}
                     </h3>
-                    <p className="text-xs text-[#64748B] leading-relaxed font-normal">
+                    <p className="text-xs text-[#176B96] leading-relaxed font-normal">
                       {step.detail}
                     </p>
                   </div>
@@ -381,7 +381,7 @@ export default function About() {
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <h3 className="text-base font-bold text-[#142B40]">{title}</h3>
-                <p className="text-xs text-[#64748B] leading-relaxed font-normal">{text}</p>
+                <p className="text-xs text-[#176B96] leading-relaxed font-normal">{text}</p>
               </li>
             ))}
           </ol>
@@ -425,7 +425,7 @@ export default function About() {
             <h2 className="text-3xl sm:text-4xl font-bold text-[#142B40] tracking-tight flex items-center gap-3">
               India <span className="text-[#176B96] font-normal">&rarr;</span> International markets
             </h2>
-            <p className="text-[#64748B] leading-relaxed text-base font-normal">
+            <p className="text-[#176B96] leading-relaxed text-base font-normal">
               {company.reach}
             </p>
           </div>
@@ -443,7 +443,7 @@ export default function About() {
             <h2 className="text-3xl sm:text-4xl font-bold text-[#142B40] tracking-tight">
               Selected steel industry relationships.
             </h2>
-            <p className="max-w-2xl text-[#64748B] leading-relaxed">
+            <p className="max-w-2xl text-[#176B96] leading-relaxed">
               A selection of steel and industrial companies listed in our
               company records.
             </p>
@@ -477,7 +477,7 @@ export default function About() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="bg-white border border-[#DCE3E8] p-6 rounded-2xl space-y-2 shadow-sm">
-              <span className="text-[10px] font-mono tracking-widest font-bold text-[#929BA5] uppercase block">
+              <span className="text-[10px] font-mono tracking-widest font-bold text-[#176B96] uppercase block">
                 Established
               </span>
               <strong className="text-2xl font-black text-[#142B40]">
@@ -486,7 +486,7 @@ export default function About() {
             </div>
 
             <div className="bg-white border border-[#DCE3E8] p-6 rounded-2xl space-y-2 shadow-sm">
-              <span className="text-[10px] font-mono tracking-widest font-bold text-[#929BA5] uppercase block">
+              <span className="text-[10px] font-mono tracking-widest font-bold text-[#176B96] uppercase block">
                 Direct contact
               </span>
               <div className="flex flex-col space-y-1 text-xs font-bold">
@@ -510,7 +510,7 @@ export default function About() {
                 className="bg-white border border-[#DCE3E8] p-6 rounded-2xl space-y-2 shadow-sm"
                 key={office.name}
               >
-                <span className="text-[10px] font-mono tracking-widest font-bold text-[#929BA5] uppercase block">
+                <span className="text-[10px] font-mono tracking-widest font-bold text-[#176B96] uppercase block">
                   {office.name}
                 </span>
                 <address className="not-italic text-xs text-[#142B40] font-medium leading-relaxed flex flex-col">
@@ -535,7 +535,7 @@ export default function About() {
             </h2>
 
             <div className="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-8 pt-4">
-              <p className="text-[#64748B] max-w-md text-base leading-relaxed font-normal">
+              <p className="text-[#176B96] max-w-md text-base leading-relaxed font-normal">
                 Contact our team to discuss your rolling mill requirements and technical enquiry.
               </p>
 

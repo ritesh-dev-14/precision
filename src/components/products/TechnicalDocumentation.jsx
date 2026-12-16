@@ -71,7 +71,7 @@ export default function TechnicalDocumentation({
                 className={`py-3 px-5 text-xs font-mono font-bold uppercase tracking-wider whitespace-nowrap transition-all rounded-t-xl cursor-pointer ${
                   isSelected
                     ? "border-b-2 border-[#006699] text-[#006699] bg-white shadow-sm"
-                    : "border-b-2 border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-100/60"
+                    : "border-b-2 border-transparent text-[#176B96] hover:text-[#0B3554] hover:bg-slate-100/60"
                 }`}
               >
                 0{idx + 1} {p.name}
@@ -95,7 +95,7 @@ export default function TechnicalDocumentation({
                 className={`text-xs font-mono font-bold uppercase tracking-wider px-4 py-2 transition-all rounded-xl cursor-pointer ${
                   currentTab === tab
                     ? "bg-[#006699] text-white shadow-sm"
-                    : "bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 hover:text-slate-900"
+                    : "bg-slate-100 text-[#176B96] border border-slate-200 hover:bg-slate-200 hover:text-[#0B3554]"
                 }`}
               >
                 {tab}
@@ -119,7 +119,7 @@ export default function TechnicalDocumentation({
                   {Object.entries(activeProduct.specifications).map(([key, val], idx) => (
                     <tr key={idx} className="hover:bg-slate-50 transition-colors">
                       <td className="py-3.5 px-5 font-bold capitalize text-slate-900">{key.replace(/([A-Z])/g, ' $1')}</td>
-                      <td className="py-3.5 px-5 text-slate-700 font-medium">{Array.isArray(val) ? val.join(', ') : String(val)}</td>
+                      <td className="py-3.5 px-5 text-[#176B96] font-medium">{Array.isArray(val) ? val.join(', ') : String(val)}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -147,11 +147,11 @@ export default function TechnicalDocumentation({
                     {tungstenCarbideGrades.map((g) => (
                       <tr key={g.grade} className="hover:bg-slate-50 transition-colors">
                         <td className="py-3.5 px-5 font-bold text-[#006699]">{g.grade}</td>
-                        <td className="py-3.5 px-5 text-slate-700 font-medium">{g.wc || '-'}</td>
-                        <td className="py-3.5 px-5 text-slate-700 font-medium">{g.binder || g.composition || '-'}</td>
-                        <td className="py-3.5 px-5 text-slate-700 font-medium">{g.density || '-'}</td>
-                        <td className="py-3.5 px-5 text-slate-700 font-medium">{g.hardness || '-'}</td>
-                        <td className="py-3.5 px-5 text-slate-700 font-medium">{g.trs || '-'}</td>
+                        <td className="py-3.5 px-5 text-[#176B96] font-medium">{g.wc || '-'}</td>
+                        <td className="py-3.5 px-5 text-[#176B96] font-medium">{g.binder || g.composition || '-'}</td>
+                        <td className="py-3.5 px-5 text-[#176B96] font-medium">{g.density || '-'}</td>
+                        <td className="py-3.5 px-5 text-[#176B96] font-medium">{g.hardness || '-'}</td>
+                        <td className="py-3.5 px-5 text-[#176B96] font-medium">{g.trs || '-'}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -171,7 +171,7 @@ export default function TechnicalDocumentation({
                     {activeProduct.chemicalComposition.map((composition, idx) => (
                       <tr key={composition.grade || idx} className="hover:bg-slate-50 transition-colors">
                         {Object.values(composition).map((value, valueIndex) => (
-                          <td key={valueIndex} className="py-3.5 px-5 text-slate-700 font-medium">{String(value)}</td>
+                          <td key={valueIndex} className="py-3.5 px-5 text-[#176B96] font-medium">{String(value)}</td>
                         ))}
                       </tr>
                     ))}
@@ -190,7 +190,7 @@ export default function TechnicalDocumentation({
                     {Object.entries(activeProduct.chemicalComposition).map(([elem, range]) => (
                       <tr key={elem} className="hover:bg-slate-50 transition-colors">
                         <td className="py-3.5 px-5 font-bold text-slate-900">{elem}</td>
-                        <td className="py-3.5 px-5 text-slate-700 font-medium">{String(range)}</td>
+                        <td className="py-3.5 px-5 text-[#176B96] font-medium">{String(range)}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -213,7 +213,7 @@ export default function TechnicalDocumentation({
                   {Object.entries(activeProduct.dimensions).map(([k, v], idx) => (
                     <tr key={idx} className="hover:bg-slate-50 transition-colors">
                       <td className="py-3.5 px-5 font-bold text-slate-900 capitalize">{k.replace(/([A-Z])/g, ' $1')}</td>
-                      <td className="py-3.5 px-5 text-slate-700 font-medium">{Array.isArray(v) ? v.join(' × ') : String(v)}</td>
+                      <td className="py-3.5 px-5 text-[#176B96] font-medium">{Array.isArray(v) ? v.join(' × ') : String(v)}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -223,7 +223,7 @@ export default function TechnicalDocumentation({
 
           {/* 4. Applications Tab */}
           {currentTab === 'APPLICATIONS' && activeProduct.applications && (
-            <div className="space-y-3 font-sans text-xs text-slate-700">
+            <div className="space-y-3 font-sans text-xs text-[#176B96]">
               {Array.isArray(activeProduct.applications) ? (
                 <ul className="divide-y divide-slate-200 rounded-xl border border-slate-200 overflow-hidden">
                   {activeProduct.applications.map((app, idx) => (
@@ -240,7 +240,7 @@ export default function TechnicalDocumentation({
           )}
         </div>
         ) : (
-          <p id="product-detail-content" className="products-documentation__empty text-slate-600 text-xs font-mono bg-white p-6 rounded-2xl border border-slate-200">
+          <p id="product-detail-content" className="products-documentation__empty text-[#176B96] text-xs font-mono bg-white p-6 rounded-2xl border border-slate-200">
             Product-specific technical information is not listed here.{" "}
             <Link to="/contact" className="text-[#006699] font-bold hover:underline">Contact us to enquire.</Link>
           </p>

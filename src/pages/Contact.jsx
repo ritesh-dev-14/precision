@@ -118,7 +118,7 @@ function EnquiryForm() {
           >
             Send an enquiry
           </h2>
-          <p className="max-w-md text-sm leading-relaxed text-[#64748B]">
+          <p className="max-w-md text-sm leading-relaxed text-[#176B96]">
             Tell us a little about your requirement. Your details will be sent
             to our Google Sheets enquiry log so our team can follow up.
           </p>
@@ -193,7 +193,7 @@ function EnquiryForm() {
               {isSubmitting ? "Sending…" : "Send enquiry"}
               <ArrowUpRight size={16} aria-hidden="true" />
             </button>
-            <p className="text-xs leading-relaxed text-[#64748B]">
+            <p className="text-xs leading-relaxed text-[#176B96]">
               Your details are shared with our enquiry spreadsheet.
             </p>
           </div>
@@ -235,7 +235,7 @@ export default function Contact() {
         style={{ backgroundColor: BRAND.background }}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-8">
-          <div className="flex justify-between items-center pb-4 border-b border-[#DCE3E8] text-xs font-mono font-bold tracking-widest text-[#929BA5] uppercase">
+          <div className="flex justify-between items-center pb-4 border-b border-[#DCE3E8] text-xs font-mono font-bold tracking-widest text-[#176B96] uppercase">
             <span className="text-[#176B96]">{company.name}</span>
             <span>Direct Communication Channel</span>
           </div>
@@ -251,7 +251,7 @@ export default function Contact() {
                   rolling requirements.
                 </span>
               </h1>
-              <p className="text-[#64748B] text-base sm:text-lg max-w-2xl font-normal leading-relaxed">
+              <p className="text-[#176B96] text-base sm:text-lg max-w-2xl font-normal leading-relaxed">
                 {company.intro} Connect directly with our team by telephone or email to discuss product enquiries, technical specifications, procurement, or your rolling mill application.
               </p>
               <a
@@ -271,7 +271,7 @@ export default function Contact() {
                 <p className="text-sm font-bold text-[#142B40]">
                   Monday – Saturday: 09:00 – 18:00 IST
                 </p>
-                <p className="text-xs text-[#64748B] leading-relaxed">
+                <p className="text-xs text-[#176B96] leading-relaxed">
                   Engineering enquiries received via email are processed within 24 business hours.
                 </p>
               </div>
@@ -310,7 +310,7 @@ export default function Contact() {
                 <strong className="text-2xl sm:text-3xl font-black text-[#142B40] block group-hover:text-[#176B96] transition-colors break-all">
                   {contact.email}
                 </strong>
-                <p className="text-xs text-[#64748B] leading-relaxed font-normal">
+                <p className="text-xs text-[#176B96] leading-relaxed font-normal">
                   Send technical drawings, mill specifications, RFQs, or purchase orders directly to our mailbox.
                 </p>
               </div>
@@ -339,7 +339,7 @@ export default function Contact() {
                 <strong className="text-2xl sm:text-3xl font-black text-[#142B40] block group-hover:text-[#176B96] transition-colors">
                   {contact.phone}
                 </strong>
-                <p className="text-xs text-[#64748B] leading-relaxed font-normal">
+                <p className="text-xs text-[#176B96] leading-relaxed font-normal">
                   Speak directly with our technical representatives for urgent rolling mill guidance or stock availability.
                 </p>
               </div>
@@ -366,7 +366,7 @@ export default function Contact() {
             <h2 className="text-3xl font-bold text-[#142B40] tracking-tight">
               Specialized Divisions
             </h2>
-            <p className="text-sm text-[#64748B] max-w-xl font-normal">
+            <p className="text-sm text-[#176B96] max-w-xl font-normal">
               Direct your request to the appropriate department for focused technical and operational support.
             </p>
           </div>
@@ -385,7 +385,7 @@ export default function Contact() {
                     <Building2 size={18} className="text-[#176B96]" aria-hidden="true" />
                   </div>
                   <h3 className="text-lg font-bold text-[#142B40] leading-snug">{dept.name}</h3>
-                  <p className="text-xs text-[#64748B] leading-relaxed font-normal">{dept.scope}</p>
+                  <p className="text-xs text-[#176B96] leading-relaxed font-normal">{dept.scope}</p>
                 </div>
 
                 <div className="pt-4 border-t border-[#DCE3E8] space-y-2 text-xs font-mono font-bold">
@@ -431,7 +431,7 @@ export default function Contact() {
               <strong className="text-lg font-bold text-[#142B40] block">
                 {company.name}
               </strong>
-              <address className="not-italic text-sm text-[#64748B] leading-relaxed space-y-1 font-medium border-t border-[#DCE3E8] pt-4">
+              <address className="not-italic text-sm text-[#176B96] leading-relaxed space-y-1 font-medium border-t border-[#DCE3E8] pt-4">
                 {offices.registered.map((line) => (
                   <p key={line}>{line}</p>
                 ))}
@@ -448,7 +448,7 @@ export default function Contact() {
               <strong className="text-lg font-bold text-[#142B40] block">
                 {company.name}
               </strong>
-              <address className="not-italic text-sm text-[#64748B] leading-relaxed space-y-1 font-medium border-t border-[#DCE3E8] pt-4">
+              <address className="not-italic text-sm text-[#176B96] leading-relaxed space-y-1 font-medium border-t border-[#DCE3E8] pt-4">
                 {offices.corporate.map((line) => (
                   <p key={line}>{line}</p>
                 ))}
@@ -470,7 +470,7 @@ export default function Contact() {
               <h3 className="text-2xl font-bold text-[#142B40] tracking-tight">
                 {company.supplier}
               </h3>
-              <p className="text-xs text-[#64748B] leading-relaxed max-w-2xl font-normal">
+              <p className="text-xs text-[#176B96] leading-relaxed max-w-2xl font-normal">
                 All technical documentations, grade material sheets, and custom roll pass reviews are conducted under standard metallurgical protocols to optimize your mill's performance and cost per tonne.
               </p>
             </div>
