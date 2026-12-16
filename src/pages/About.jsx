@@ -15,6 +15,7 @@ import {
   vision,
   mission,
 } from "../data/company";
+import { clients } from "../data/clients";
 import "../styles/about.css";
 
 const BRAND = {
@@ -431,11 +432,44 @@ export default function About() {
         </div>
       </section>
 
-      {/* 10. Details */}
+      {/* 10. Clients */}
+      <section
+        className="py-20 bg-white border-b border-[#DCE3E8]"
+        id="clients"
+      >
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          <div className="space-y-4">
+            <SectionIndex number="10" label="Our clients" />
+            <h2 className="text-3xl sm:text-4xl font-bold text-[#142B40] tracking-tight">
+              Selected steel industry relationships.
+            </h2>
+            <p className="max-w-2xl text-[#64748B] leading-relaxed">
+              A selection of steel and industrial companies listed in our
+              company records.
+            </p>
+          </div>
+
+          <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8">
+            {clients.map((client, index) => (
+              <li
+                className="flex min-h-16 items-baseline gap-3 border-t border-[#DCE3E8] py-5 text-sm font-bold text-[#142B40]"
+                key={client}
+              >
+                <span className="font-mono text-xs font-bold text-[#176B96]">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <span>{client}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* 11. Details */}
       <section className="py-20 bg-[#F5F8FA] border-b border-[#DCE3E8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="space-y-4">
-            <SectionIndex number="10" label="Company details" />
+            <SectionIndex number="11" label="Company details" />
             <h2 className="text-3xl sm:text-4xl font-bold text-[#142B40] tracking-tight">
               {company.name}
             </h2>
@@ -490,11 +524,11 @@ export default function About() {
         </div>
       </section>
 
-      {/* 11. CTA Section */}
+      {/* 12. CTA Section */}
       <section className="py-20 bg-white text-[#142B40]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-[#F5F8FA] rounded-3xl border border-[#DCE3E8] p-8 sm:p-12 lg:p-16 shadow-sm space-y-8">
-            <SectionIndex number="11" label="Start a conversation" />
+            <SectionIndex number="12" label="Start a conversation" />
             <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[#142B40] uppercase leading-tight">
               Let’s discuss your <br />
               <span className="text-[#176B96] font-normal">rolling application.</span>

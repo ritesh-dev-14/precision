@@ -4,6 +4,29 @@
   color: #252b2d;
 }
 
+.site-header--home-top {
+  border-bottom-color: transparent;
+  background: transparent;
+  color: #f5f4ef;
+}
+
+.site-header--home-top .site-header__link,
+.site-header--home-top .site-header__menu-toggle {
+  color: #f5f4ef;
+}
+
+.site-header--home-top .site-header__link:hover {
+  background-color: rgb(255 255 255 / 10%);
+}
+
+.site-header--home-top .site-header__link--active {
+  color: #fff;
+}
+
+.site-header--home-top .site-header__menu-toggle:hover {
+  background: rgb(255 255 255 / 12%);
+}
+
 .site-header__link {
   display: inline-flex;
   align-items: center;

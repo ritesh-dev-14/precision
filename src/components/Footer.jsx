@@ -20,7 +20,6 @@ const footerLinks = [
   { to: "/", label: "Home" },
   { to: "/products", label: "Products" },
   { to: "/about", label: "About" },
-  { to: "/clients", label: "Clients" },
   { to: "/contact", label: "Contact" },
 ];
 

@@ -1,8 +1,5 @@
-import Hero from "../components/home/Hero";
+import CompanyHome from "../components/home/CompanyHome";
+
 export default function Home() {
-  return (
-    <>
-      <Hero />
-    </>
-  );
+  return <CompanyHome />;
 }

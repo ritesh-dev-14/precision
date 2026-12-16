@@ -6,9 +6,9 @@ import Preloader from "../components/Preloader";
 
 const pageMetadata = {
   "/": {
-    title: "Precision Metallurgy India | Rolling Mill Rolls & Components",
+    title: "Precision Metallurgy India | A Partner in Mill Performance",
     description:
-      "High-performance rolls and rolling mill components for TMT bar, wire rod and hot rolling applications.",
+      "Precision Metallurgy India partners with TMT bar and wire rod rolling mills to improve performance, extend operating life and help lower cost per tonne.",
   },
   "/products": {
     title: "Rolling Mill Rolls & Components | Precision Metallurgy India",
@@ -24,11 +24,6 @@ const pageMetadata = {
     title: "Technical Enquiry | Precision Metallurgy India",
     description:
       "Contact Precision Metallurgy India about rolling mill rolls, components and your TMT, wire rod or hot rolling requirements.",
-  },
-  "/clients": {
-    title: "Selected Clients | Precision Metallurgy India",
-    description:
-      "View the selected steel and industrial companies listed in Precision Metallurgy India's client directory.",
   },
   "*": {
     title: "Page Not Found | Precision Metallurgy India",

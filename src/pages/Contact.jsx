@@ -1,4 +1,14 @@
-import { ArrowUpRight, Building2, Clock, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
+import { useRef, useState } from "react";
+import {
+  ArrowDown,
+  ArrowUpRight,
+  Building2,
+  Clock,
+  Mail,
+  MapPin,
+  Phone,
+  ShieldCheck,
+} from "lucide-react";
 import { company, contact, offices } from "../data/company";
 import "../styles/inner-pages.css";
 
@@ -34,6 +44,176 @@ const DEPARTMENTS = [
     scope: "Material test certificates, chemical compositions & grade specifications",
   },
 ];
+
+function EnquiryForm() {
+  const formRef = useRef(null);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [status, setStatus] = useState(null);
+
+  async function handleSubmit(event) {
+    event.preventDefault();
+    if (!formRef.current) return;
+
+    setIsSubmitting(true);
+    setStatus(null);
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: formRef.current.elements.name.value.trim(),
+          phone: formRef.current.elements.phone.value.trim(),
+          email: formRef.current.elements.email.value.trim(),
+          message: formRef.current.elements.message.value.trim(),
+        }),
+      });
+
+      let result;
+      try {
+        result = await response.json();
+      } catch {
+        throw new Error("The enquiry service returned an invalid response. Please try again later.");
+      }
+
+      if (!response.ok || result.success !== true) {
+        throw new Error(result.message || "We couldn't send your enquiry.");
+      }
+
+      formRef.current.reset();
+      setStatus({
+        type: "success",
+        message: "Your enquiry has been recorded. Our team will be in touch.",
+      });
+    } catch (error) {
+      setStatus({
+        type: "error",
+        message:
+          error instanceof Error
+            ? error.message
+            : "We couldn't send your enquiry. Please try again or contact us directly by email or phone.",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
+  }
+
+  const inputClassName =
+    "w-full rounded-xl border border-[#DCE3E8] bg-white px-4 py-3.5 text-sm text-[#142B40] outline-none transition focus:border-[#176B96] focus:ring-2 focus:ring-[#176B96]/15";
+
+  return (
+    <section
+      className="scroll-mt-24 border-b border-[#DCE3E8] bg-[#F5F8FA] py-20"
+      id="enquiry-form"
+      aria-labelledby="enquiry-form-title"
+    >
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-16 lg:px-8">
+        <div className="space-y-4 lg:col-span-4">
+          <span className="inline-block rounded-full border border-[#DCE3E8] bg-white px-3.5 py-1.5 text-xs font-mono font-bold uppercase tracking-widest text-[#176B96]">
+            Contact our team
+          </span>
+          <h2
+            className="text-3xl font-bold tracking-tight text-[#142B40] sm:text-4xl"
+            id="enquiry-form-title"
+          >
+            Send an enquiry
+          </h2>
+          <p className="max-w-md text-sm leading-relaxed text-[#64748B]">
+            Tell us a little about your requirement. Your details will be sent
+            to our Google Sheets enquiry log so our team can follow up.
+          </p>
+        </div>
+
+        <form
+          ref={formRef}
+          className="grid grid-cols-1 gap-5 rounded-3xl border border-[#DCE3E8] bg-white p-6 shadow-sm sm:grid-cols-2 sm:p-8 lg:col-span-8"
+          onSubmit={handleSubmit}
+          aria-busy={isSubmitting}
+        >
+          <label className="block space-y-2">
+            <span className="text-xs font-semibold text-[#142B40]">
+              Your name <span aria-hidden="true">*</span>
+            </span>
+            <input
+              className={inputClassName}
+              type="text"
+              name="name"
+              autoComplete="name"
+              maxLength={120}
+              required
+            />
+          </label>
+
+          <label className="block space-y-2">
+            <span className="text-xs font-semibold text-[#142B40]">
+              Email address <span aria-hidden="true">*</span>
+            </span>
+            <input
+              className={inputClassName}
+              type="email"
+              name="email"
+              autoComplete="email"
+              maxLength={254}
+              required
+            />
+          </label>
+
+          <label className="block space-y-2">
+            <span className="text-xs font-semibold text-[#142B40]">
+              Phone number
+            </span>
+            <input
+              className={inputClassName}
+              type="tel"
+              name="phone"
+              autoComplete="tel"
+              maxLength={40}
+            />
+          </label>
+
+          <label className="block space-y-2 sm:col-span-2">
+            <span className="text-xs font-semibold text-[#142B40]">
+              How can we help? <span aria-hidden="true">*</span>
+            </span>
+            <textarea
+              className={`${inputClassName} min-h-36 resize-y`}
+              name="message"
+              rows={5}
+              maxLength={5000}
+              required
+            />
+          </label>
+
+          <div className="flex flex-col items-start gap-4 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
+            <button
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#176B96] px-6 text-xs font-bold uppercase tracking-wider text-white transition-colors hover:bg-[#0B3554] disabled:cursor-wait disabled:opacity-60"
+              type="submit"
+              disabled={isSubmitting}
+            >
+              {isSubmitting ? "Sending…" : "Send enquiry"}
+              <ArrowUpRight size={16} aria-hidden="true" />
+            </button>
+            <p className="text-xs leading-relaxed text-[#64748B]">
+              Your details are shared with our enquiry spreadsheet.
+            </p>
+          </div>
+
+          {status && (
+            <p
+              className={`sm:col-span-2 text-sm leading-relaxed ${
+                status.type === "success" ? "text-[#176B96]" : "text-red-700"
+              }`}
+              role={status.type === "error" ? "alert" : "status"}
+              aria-live="polite"
+            >
+              {status.message}
+            </p>
+          )}
+        </form>
+      </div>
+    </section>
+  );
+}
 
 export default function Contact() {
   return (
@@ -74,6 +254,12 @@ export default function Contact() {
               <p className="text-[#64748B] text-base sm:text-lg max-w-2xl font-normal leading-relaxed">
                 {company.intro} Connect directly with our team by telephone or email to discuss product enquiries, technical specifications, procurement, or your rolling mill application.
               </p>
+              <a
+                className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-[#176B96] px-6 text-xs font-bold uppercase tracking-wider text-white transition-colors hover:bg-[#0B3554]"
+                href="#enquiry-form"
+              >
+                Send an enquiry <ArrowDown size={16} aria-hidden="true" />
+              </a>
             </div>
 
             <div className="lg:col-span-4 bg-white p-6 rounded-2xl border border-[#DCE3E8] shadow-sm space-y-4">
@@ -93,6 +279,8 @@ export default function Contact() {
           </div>
         </div>
       </section>
+
+      <EnquiryForm />
 
       {/* 2. Direct Contact Cards Section */}
       <section className="py-20 bg-white border-b border-[#DCE3E8]">

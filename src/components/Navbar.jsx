@@ -8,7 +8,6 @@ const links = [
   { path: "/", label: "Home" },
   { path: "/products", label: "Products" },
   { path: "/about", label: "About" },
-  { path: "/clients", label: "Clients" },
   { path: "/contact", label: "Contact" },
 ];
 
@@ -18,6 +17,7 @@ export default function Navbar() {
   const mobileMenuButton = useRef(null);
   const location = useLocation();
   const mobileOpen = mobileOpenOn === location.pathname;
+  const isHome = location.pathname === "/";
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -53,7 +53,9 @@ export default function Navbar() {
   return (
     <header
       className={`site-header fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "py-3 shadow-sm" : "py-4"
+        scrolled
+          ? "py-3 shadow-sm"
+          : `py-4${isHome ? " site-header--home-top" : ""}`
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
@@ -99,7 +101,7 @@ export default function Navbar() {
         <div className="hidden lg:flex items-center gap-4">
           <Link
             className="site-header__cta inline-flex items-center gap-2 font-bold px-5 py-2.5 text-xs tracking-wider uppercase rounded-xl text-white"
-            to="/contact"
+            to="/contact#enquiry-form"
           >
             <span>Technical Enquiry</span>
             <ArrowUpRight size={15} className="text-white" />
@@ -145,7 +147,7 @@ export default function Navbar() {
             <div className="pt-6">
               <Link
                 className="site-header__mobile-cta w-full flex items-center justify-center gap-2 text-white py-3.5 text-xs font-bold tracking-wider uppercase rounded-xl"
-                to="/contact"
+                to="/contact#enquiry-form"
                 onClick={() => setMobileOpenOn(null)}
               >
                 <span>Technical Enquiry</span>
