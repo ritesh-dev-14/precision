@@ -119,8 +119,8 @@ function CompanyHome() {
               Precision Metallurgy India Private Limited
             </p>
             <h1 id="company-home-title">
-              Better mill performance.
-              <span>Built on partnership.</span>
+              Precision in every pass.
+              <span>Value in every tonne.</span>
             </h1>
             <p className="company-home__hero-intro">
               We work alongside TMT bar and wire rod rolling mills to improve
